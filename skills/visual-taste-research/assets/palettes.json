@@ -1,0 +1,146 @@
+{
+  "schema": "visual-taste-research/palettes@1",
+  "updated": "2026-12-17",
+  "license": "CC0-1.0 (curated hex values; Chinese traditional color names are public-domain cultural terms)",
+  "usage": "Pick 1 palette, keep 4-6 colors, assign 60/30/10 roles, run scripts/check-contrast.mjs before shipping.",
+  "palettes": [
+    {
+      "id": "xuanzhi-ink",
+      "name": "宣纸·墨绿·朱砂",
+      "english": "Rice Paper & Cinnabar",
+      "mood": ["古籍", "东方", "克制", "手作", "文博"],
+      "useCase": "文博、古籍、茶、东方文化类网页与长卷/展览页面",
+      "colors": [
+        { "name": "宣纸", "nameEn": "Rice Paper", "hex": "#F4ECDC", "role": "background" },
+        { "name": "素笺", "nameEn": "Paper Surface", "hex": "#FBF6EA", "role": "surface" },
+        { "name": "松烟墨", "nameEn": "Pine Ink", "hex": "#241C15", "role": "text" },
+        { "name": "黛绿", "nameEn": "Deep Jade", "hex": "#2F5D50", "role": "primary" },
+        { "name": "朱砂", "nameEn": "Cinnabar", "hex": "#A63A2B", "role": "accent" },
+        { "name": "鎏金", "nameEn": "Gilt", "hex": "#C6A165", "role": "decorative" }
+      ],
+      "contrast": {
+        "textOnBackground": 14.28,
+        "primaryOnBackground": 6.38,
+        "accentOnBackground": 5.48,
+        "accentWhiteText": 6.09,
+        "note": "鎏金与宣纸对比度约 2.06:1，仅用于边框、印章、分隔线，不用于正文。"
+      },
+      "board": "palette-01-xuanzhi-ink.png"
+    },
+    {
+      "id": "songci-qingdai",
+      "name": "宋瓷青黛",
+      "english": "Celadon & Indigo",
+      "mood": ["清雅", "宋韵", "温润", "安静"],
+      "useCase": "茶文化、图书、医疗健康、东方生活方式品牌",
+      "colors": [
+        { "name": "月白", "nameEn": "Moon White", "hex": "#E9F0EC", "role": "background" },
+        { "name": "素白", "nameEn": "Clean White", "hex": "#F7FAF7", "role": "surface" },
+        { "name": "墨青", "nameEn": "Ink Teal", "hex": "#1E3A36", "role": "text" },
+        { "name": "黛青", "nameEn": "Celadon Teal", "hex": "#3F6B62", "role": "primary" },
+        { "name": "朱磦", "nameEn": "Soft Vermilion", "hex": "#A64B38", "role": "accent" },
+        { "name": "蜜合", "nameEn": "Honey Gold", "hex": "#D8B47A", "role": "decorative" }
+      ],
+      "contrast": {
+        "textOnBackground": 10.59,
+        "primaryOnBackground": 5.2,
+        "accentOnBackground": 4.92,
+        "accentWhiteText": 5.39,
+        "note": "蜜合色对比度约 1.69:1，只作装饰；朱磦作强调色与小面积按钮。"
+      },
+      "board": "palette-02-songci-qingdai.png"
+    },
+    {
+      "id": "zhusha-yeyan",
+      "name": "朱砂夜宴",
+      "english": "Vermilion Night",
+      "mood": ["夜宴", "戏台", "浓郁", "戏剧性", "节庆"],
+      "useCase": "深色封面、展陈、剧场/夜场活动、节庆主视觉",
+      "colors": [
+        { "name": "墨夜", "nameEn": "Ink Night", "hex": "#0E1613", "role": "background" },
+        { "name": "深松", "nameEn": "Deep Pine", "hex": "#18261F", "role": "surface" },
+        { "name": "米白", "nameEn": "Warm Cream", "hex": "#F3E8D0", "role": "text" },
+        { "name": "鎏金", "nameEn": "Gilt", "hex": "#C9A468", "role": "primary" },
+        { "name": "朱砂", "nameEn": "Vermilion", "hex": "#D2553D", "role": "accent" },
+        { "name": "灰绿", "nameEn": "Sage Gray", "hex": "#93A89C", "role": "secondary" }
+      ],
+      "contrast": {
+        "textOnBackground": 15.11,
+        "primaryOnBackground": 7.87,
+        "accentOnBackground": 4.47,
+        "accentWhiteText": 3.89,
+        "note": "朱砂在深底上适合大标题、线条与图形；若要朱砂底配白字，请改用更深的 #B8432F 或直接用米白字。"
+      },
+      "board": "palette-03-zhusha-yeyan.png"
+    },
+    {
+      "id": "yaopu-muke",
+      "name": "药铺木刻",
+      "english": "Apothecary Woodcut",
+      "mood": ["手作", "药铺", "木刻", "旧纸", "温暖"],
+      "useCase": "中医药、老字号、非遗手作、地方文化项目",
+      "colors": [
+        { "name": "药笺", "nameEn": "Herb Paper", "hex": "#F7EEDB", "role": "background" },
+        { "name": "素纸", "nameEn": "Warm White", "hex": "#FCF7EB", "role": "surface" },
+        { "name": "栗壳", "nameEn": "Chestnut Ink", "hex": "#2F2218", "role": "text" },
+        { "name": "赭石", "nameEn": "Ochre", "hex": "#8C5A33", "role": "primary" },
+        { "name": "朱红", "nameEn": "Seal Red", "hex": "#B3402C", "role": "accent" },
+        { "name": "草绿", "nameEn": "Herb Green", "hex": "#6C7F5A", "role": "secondary" }
+      ],
+      "contrast": {
+        "textOnBackground": 13.36,
+        "primaryOnBackground": 5.02,
+        "accentOnBackground": 4.94,
+        "accentWhiteText": 5.39,
+        "note": "草绿对比度约 3.78:1，用于标签、图形与次要信息，不用于长正文。"
+      },
+      "board": "palette-04-yaopu-muke.png"
+    },
+    {
+      "id": "dianqing-yuebai",
+      "name": "靛青月白",
+      "english": "Indigo & Moon White",
+      "mood": ["清冷", "学术", "理性", "安静"],
+      "useCase": "学术研究、数据报告、辨证/推理类界面、知识型产品",
+      "colors": [
+        { "name": "月白", "nameEn": "Moon White", "hex": "#EEF2F4", "role": "background" },
+        { "name": "素白", "nameEn": "Clean White", "hex": "#FAFCFC", "role": "surface" },
+        { "name": "藏蓝", "nameEn": "Navy Ink", "hex": "#1F3247", "role": "text" },
+        { "name": "靛青", "nameEn": "Indigo", "hex": "#334E68", "role": "primary" },
+        { "name": "朱砂", "nameEn": "Cinnabar", "hex": "#A63A2B", "role": "accent" },
+        { "name": "金棕", "nameEn": "Antique Gold", "hex": "#B39257", "role": "decorative" }
+      ],
+      "contrast": {
+        "textOnBackground": 11.61,
+        "primaryOnBackground": 7.67,
+        "accentOnBackground": 5.72,
+        "accentWhiteText": 6.09,
+        "note": "金棕与月白对比度约 2.6:1，用于细线、图标与装饰。"
+      },
+      "board": "palette-05-dianqing-yuebai.png"
+    },
+    {
+      "id": "ruishi-grid",
+      "name": "瑞士网格·炭黑朱红",
+      "english": "Swiss Grid & Signal Red",
+      "mood": ["现代", "理性", "网格", "编辑感", "极简"],
+      "useCase": "作品集、PPT/演示、数据报告、现代品牌官网",
+      "colors": [
+        { "name": "纸白", "nameEn": "Paper White", "hex": "#F7F7F5", "role": "background" },
+        { "name": "纯白", "nameEn": "Pure White", "hex": "#FFFFFF", "role": "surface" },
+        { "name": "炭黑", "nameEn": "Charcoal", "hex": "#1B1B1A", "role": "text" },
+        { "name": "石灰", "nameEn": "Slate Gray", "hex": "#5C5C59", "role": "secondary" },
+        { "name": "信号红", "nameEn": "Signal Red", "hex": "#C8412B", "role": "accent" },
+        { "name": "浅灰", "nameEn": "Line Gray", "hex": "#D9D9D6", "role": "line" }
+      ],
+      "contrast": {
+        "textOnBackground": 16.07,
+        "secondaryOnBackground": 6.25,
+        "accentOnBackground": 4.61,
+        "accentWhiteText": 4.94,
+        "note": "浅灰仅作分隔线/背景块，不作文字色。"
+      },
+      "board": "palette-06-ruishi-grid.png"
+    }
+  ]
+}
